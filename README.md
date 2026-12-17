@@ -1,9 +1,9 @@
 ## Hi 👋😬
-- 🔭 I’m currently looking for Data Science Opportunity 😎
-- 🌱 I’m currently learning AI/ML
-- 👯 I’m looking to collaborate on Analysis or Machine Learning Project
-- 🤔 I’m looking for help with Job search.
-- 💬 Ask me about Data
+- 🔭 I’m currently looking for Risk Analytics Opportunity 😎
+- 🌱 I’m currently learning AI Governance
+- 👯 I'm certified in AZ-900, DP-900, AI-900, PSM-1, PL-300
+- 🤔 I’m looking for assistance in job search.
+- 💬 Ask me about Data.
 - ⚡ Fun fact: I am writing a book and also post a 2-3 pager posts about Data & stuff...
 
 
